@@ -1,0 +1,11 @@
+Chúng tôi tự hào thông báo rằng chúng tôi đã hợp tác với Coinify, một nền tảng cơ sở hạ tầng giao dịch cho phép người dùng mua Bitcoin và các loại tiền điện tử hàng đầu khác, để giúp việc mua tài sản kỹ thuật số đối với số dư giao dịch [**Primexbt**](https://itvi.pro/primexbt/) của bạn dễ dàng hơn nhiều và được sắp xếp hợp lý hơn.
+
+Coinify là một nền tảng cơ sở hạ tầng giao dịch an toàn và tuân thủ không chỉ mang lại sự dễ dàng trong việc mua tiền điện tử bằng thẻ ghi nợ, thẻ tín dụng và chuyển khoản ngân hàng cho người dùng của chúng tôi mà còn có mức độ tuân thủ quy định cao. Coinify làm việc cùng với các cơ quan quản lý quốc gia và quốc tế như Cơ quan tài chính Đan Mạch, Cơ quan thuế Đan Mạch và Nhóm công tác về Blockchain và tiền tệ ảo thuộc Ủy ban Châu Âu nhằm đảm bảo đáp ứng đầy đủ các tiêu chuẩn quy định.
+
+Coinify sẽ cho phép người dùng của chúng tôi mua Bitcoin và các loại tiền điện tử khác thông qua giao thức fiat trực tiếp gắn liền với số dư giao dịch của người dùng, nghĩa là người dùng hiện có thể chỉ cần mua Bitcoin bằng thẻ tín dụng và thẻ ghi nợ VISA hoặc Mastercard của họ, cũng như bằng chuyển khoản ngân hàng . **[PrimeXBT là gì](https://itvi.pro/primexbt/)?**
+
+Chúng tôi đã xác định rằng hành trình giao dịch bắt đầu bằng việc mua tiền điện tử cho nhiều người dùng của chúng tôi và đã cố gắng hướng tới việc làm cho nó dễ tiếp cận và dễ sử dụng hơn. Mục tiêu của chúng tôi là đơn giản hóa và hợp lý hóa giao dịch ngay từ đầu và những quan hệ đối tác này chỉ là bước khởi đầu.
+
+PrimeXBT có kế hoạch mở rộng mạnh mẽ số lượng quan hệ đối tác mà chúng tôi thực hiện trong năm mới vừa được công bố khi chúng tôi tiếp tục thúc đẩy trở thành một nền tảng toàn cầu hơn và có sẵn cho người dùng của chúng tôi.
+
+Để kỷ niệm mối quan hệ hợp tác này, cho đến ngày 31 tháng 1 năm 2021, sẽ có 0% phí đối với Bitcoin được mua bằng thẻ qua Coinify đối với số dư PrimeXBT của bạn! Chúng tôi hy vọng bạn có thể tận dụng lợi thế này và bỏ qua khoản phí 4% thông thường đi kèm với việc mua Bitcoin bằng thẻ. [PrimeXBT review](https://itvi.pro/primexbt/)
